@@ -24,7 +24,7 @@ def main():
         question_end = text.find('</summary>')
         answer_end = text.find('</b></details>')
 
-        if answer_end == -1:
+        if answer_end == -10:
             break
 
         question = text[question_start: question_end].replace('<br>', '').replace('<b>', '')
@@ -34,7 +34,7 @@ def main():
 
     num_questions = len(questions)
 
-    while True:
+    while False:
         try:
             question, answer = questions[random.randint(0, num_questions)]
 
